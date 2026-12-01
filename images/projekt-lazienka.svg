@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Zabudowa łazienki na wymiar z dębową szafką podumywalkową i słupkiem">
+  <defs>
+    <linearGradient id="tileWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4F2EE"/>
+      <stop offset="100%" stop-color="#E4E0D8"/>
+    </linearGradient>
+    <linearGradient id="oakBath" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C99F72"/>
+      <stop offset="100%" stop-color="#9E7348"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="465" fill="url(#tileWall)"/>
+  <rect y="465" width="800" height="95" fill="#D5CFC5"/>
+
+  <!-- Delikatne linie wielkoformatowych płytek -->
+  <g stroke="#DAD4CA" stroke-width="1">
+    <line x1="0" y1="155" x2="800" y2="155"/>
+    <line x1="0" y1="310" x2="800" y2="310"/>
+    <line x1="266" y1="0" x2="266" y2="465"/>
+    <line x1="532" y1="0" x2="532" y2="465"/>
+  </g>
+
+  <!-- Owalne podświetlane lustro -->
+  <ellipse cx="300" cy="175" rx="95" ry="122" fill="#FFF7DF" opacity="0.65"/>
+  <ellipse cx="300" cy="175" rx="88" ry="115" fill="#E8EEF0" stroke="#B7B0A4" stroke-width="3"/>
+  <line x1="255" y1="130" x2="315" y2="95" stroke="#FFFFFF" stroke-width="6" opacity="0.55" stroke-linecap="round"/>
+
+  <!-- Umywalka nablatowa i bateria -->
+  <path d="M235 316 C235 344 365 344 365 316 Z" fill="#FFFFFF" stroke="#CBC5BB" stroke-width="1.5"/>
+  <rect x="235" y="308" width="130" height="10" rx="4" fill="#FFFFFF" stroke="#CBC5BB" stroke-width="1.2"/>
+  <path d="M300 308 L300 278 C300 268 318 268 318 278" fill="none" stroke="#2D2A26" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Wisząca szafka podumywalkowa z ryflowanego dębu -->
+  <rect x="135" y="338" width="330" height="96" rx="2" fill="url(#oakBath)" stroke="#7B5530" stroke-width="1.5"/>
+  <rect x="128" y="330" width="344" height="10" rx="2" fill="#F8F6F2" stroke="#CBC5BB" stroke-width="1"/>
+  <line x1="300" y1="340" x2="300" y2="434" stroke="#7B5530" stroke-width="1.5"/>
+  <g stroke="#855D36" stroke-width="2">
+    <line x1="150" y1="348" x2="150" y2="424"/><line x1="162" y1="348" x2="162" y2="424"/>
+    <line x1="174" y1="348" x2="174" y2="424"/><line x1="186" y1="348" x2="186" y2="424"/>
+    <line x1="198" y1="348" x2="198" y2="424"/><line x1="210" y1="348" x2="210" y2="424"/>
+    <line x1="222" y1="348" x2="222" y2="424"/><line x1="234" y1="348" x2="234" y2="424"/>
+    <line x1="246" y1="348" x2="246" y2="424"/><line x1="258" y1="348" x2="258" y2="424"/>
+    <line x1="270" y1="348" x2="270" y2="424"/><line x1="282" y1="348" x2="282" y2="424"/>
+    <line x1="318" y1="348" x2="318" y2="424"/><line x1="330" y1="348" x2="330" y2="424"/>
+    <line x1="342" y1="348" x2="342" y2="424"/><line x1="354" y1="348" x2="354" y2="424"/>
+    <line x1="366" y1="348" x2="366" y2="424"/><line x1="378" y1="348" x2="378" y2="424"/>
+    <line x1="390" y1="348" x2="390" y2="424"/><line x1="402" y1="348" x2="402" y2="424"/>
+    <line x1="414" y1="348" x2="414" y2="424"/><line x1="426" y1="348" x2="426" y2="424"/>
+    <line x1="438" y1="348" x2="438" y2="424"/><line x1="450" y1="348" x2="450" y2="424"/>
+  </g>
+
+  <!-- Słupek łazienkowy i zabudowa pralki po prawej -->
+  <rect x="520" y="60" width="175" height="405" fill="#E3DDD3" stroke="#BEB5A7" stroke-width="1.5"/>
+  <line x1="520" y1="220" x2="695" y2="220" stroke="#BEB5A7" stroke-width="1.5"/>
+  <line x1="520" y1="325" x2="695" y2="325" stroke="#BEB5A7" stroke-width="1.5"/>
+  <!-- Wnęka na ręczniki -->
+  <rect x="534" y="232" width="147" height="80" fill="url(#oakBath)"/>
+  <rect x="556" y="278" width="102" height="14" rx="5" fill="#F6F4F0"/>
+  <rect x="562" y="264" width="90" height="13" rx="5" fill="#D5D0C7"/>
+</svg>
