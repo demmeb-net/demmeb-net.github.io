@@ -1,0 +1,30 @@
+# demmeb – Meble na wymiar
+
+> Lokalna firma stolarska z Krzeszowa Górnego zajmująca się projektowaniem, produkcją i montażem mebli na wymiar dla mieszkań i domów. Każdy projekt powstaje indywidualnie od zera, bez gotowych modułów sklepowych.
+
+## Oferta
+
+- Kuchnie na wymiar
+- Szafy i garderoby na wymiar (zabudowy wnęk)
+- Zabudowy salonu (m.in. ściany RTV, regały)
+- Meble łazienkowe na wymiar (szafki podumywalkowe, zabudowy pralki)
+
+## Proces realizacji
+
+1. **Pomiar i rozmowa** – przyjazd z próbnikami kolorów, dokładny pomiar pomieszczenia oraz omówienie potrzeb.
+2. **Projekt i wycena** – przygotowanie projektu oraz wizualizacji pomieszczenia wraz z wyceną.
+3. **Produkcja i montaż** – wykonanie mebli we własnej stolarni i montaż w ustalonym terminie.
+
+## Kontakt
+
+- **Telefon:** +48 606 142 353
+- **E-mail:** demmeb10@gmail.com
+- **Adres:** Krzeszów Górny 69a, Polska
+
+## Strony i zasoby
+
+- [Strona główna](https://demmeb.net/): Pełna prezentacja oferty, realizacji i formularz kontaktowy
+- [Przykładowe projekty](https://demmeb.net/#projekty): Galeria przykładowych realizacji (kuchnie, szafy, salon, łazienka)
+- [O nas](https://demmeb.net/#o-nas): Informacje o firmie i etapach współpracy
+- [Kontakt i wycena](https://demmeb.net/#kontakt): Dane kontaktowe oraz formularz zapytania o wycenę
+- [Mapa strony (XML)](https://demmeb.net/sitemap.xml): Sitemap strony i zdjęć
